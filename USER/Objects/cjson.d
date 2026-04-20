@@ -1,0 +1,10 @@
+.\objects\cjson.o: src\cJSON.c
+.\objects\cjson.o: E:\Study\keil_5.28a\keil5.28_core\ARM\ARMCC\Bin\..\include\string.h
+.\objects\cjson.o: E:\Study\keil_5.28a\keil5.28_core\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\cjson.o: E:\Study\keil_5.28a\keil5.28_core\ARM\ARMCC\Bin\..\include\math.h
+.\objects\cjson.o: E:\Study\keil_5.28a\keil5.28_core\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\cjson.o: E:\Study\keil_5.28a\keil5.28_core\ARM\ARMCC\Bin\..\include\limits.h
+.\objects\cjson.o: E:\Study\keil_5.28a\keil5.28_core\ARM\ARMCC\Bin\..\include\ctype.h
+.\objects\cjson.o: E:\Study\keil_5.28a\keil5.28_core\ARM\ARMCC\Bin\..\include\float.h
+.\objects\cjson.o: .\include\cJSON.h
+.\objects\cjson.o: E:\Study\keil_5.28a\keil5.28_core\ARM\ARMCC\Bin\..\include\stddef.h

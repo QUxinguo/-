@@ -1,0 +1,27 @@
+# Keil 项目编译输出文件
+*.axf
+*.hex
+*.bin
+*.crf
+*.d
+*.o
+*.lst
+*.map
+*.lnp
+*.dep
+*.iex
+*.htm
+*.scvd
+*.uvgui*
+*.uvoptx
+*.uvguix.*
+*.dbg*
+*.plg
+
+# 项目目录
+/Objects/
+/Listings/
+
+# 其他常见文件
+.DS_Store
+Thumbs.db
